@@ -1,0 +1,32 @@
+#ytal-wrap {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  contain: layout style;
+}
+#ytal-wrap canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+/* While the glow is active, let it show through YouTube's opaque page layers */
+html.ytal-on ytd-app,
+html.ytal-on ytd-app > #content,
+html.ytal-on #page-manager,
+html.ytal-on ytd-watch-flexy,
+html.ytal-on #player-theater-container,
+html.ytal-on #player-container-outer,
+html.ytal-on #player-container-inner {
+  background: transparent !important;
+}
+/* Hide YouTube's built-in cinematic glow to avoid a double effect */
+html.ytal-on #cinematics,
+html.ytal-on #cinematics-container {
+  display: none !important;
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <header>
+    <h1>Ambient Light</h1>
+    <label class="switch">
+      <input type="checkbox" id="enabled" />
+      <span class="slider"></span>
+    </label>
+  </header>
+
+  <div class="presets">
+    <button data-preset="subtle">Subtle</button>
+    <button data-preset="balanced">Balanced</button>
+    <button data-preset="vivid">Vivid</button>
+    <button data-preset="cinema">Cinema</button>
+  </div>
+
+  <div id="controls"></div>
+
+  <label class="row check">
+    <span>Show in fullscreen</span>
+    <input type="checkbox" id="fullscreen" />
+  </label>
+
+  <button id="reset">Reset to defaults</button>
+  <script src="popup.js"></script>
+</body>
+</html>
