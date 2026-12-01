@@ -1,3 +1,7 @@
+/**
+ * Ambient Light for YouTube
+ * Created by Deepak Katiyar
+ */
 (() => {
   const DEFAULTS = {
     enabled: true,

@@ -26,3 +26,6 @@ input[type=range] { width: 100%; accent-color: #ff4e45; }
 .slider::before { content: ""; position: absolute; width: 16px; height: 16px; left: 3px; top: 3px; background: #fff; border-radius: 50%; transition: .2s; }
 .switch input:checked + .slider { background: #ff4e45; }
 .switch input:checked + .slider::before { transform: translateX(16px); }
+
+.credit { margin-top: 12px; padding-top: 10px; border-top: 1px solid #272727; text-align: center; font-size: 11px; color: #7d8187; letter-spacing: .3px; }
+.credit strong { color: #ff4e45; font-weight: 500; }

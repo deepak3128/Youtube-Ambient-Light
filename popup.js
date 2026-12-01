@@ -1,3 +1,7 @@
+/**
+ * Ambient Light for YouTube
+ * Created by Deepak Katiyar
+ */
 const DEFAULTS = {
   enabled: true, intensity: 70, blur: 40, size: 130, saturation: 180,
   brightness: 100, smoothing: 30, fps: 24, fade: 600, fullscreen: true

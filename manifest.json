@@ -1,8 +1,9 @@
 {
   "manifest_version": 3,
   "name": "Ambient Light for YouTube",
-  "version": "1.0.0",
-  "description": "Adds a customizable ambient glow around YouTube videos that matches the content you're watching.",
+  "version": "1.0.1",
+  "author": "Deepak Katiyar",
+  "description": "Adds a customizable ambient glow around YouTube videos that matches the content you're watching. Made by Deepak Katiyar.",
   "permissions": ["storage"],
   "content_scripts": [
     {

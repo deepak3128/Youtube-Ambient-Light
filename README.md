@@ -63,6 +63,11 @@ Click the extension icon in the toolbar to open the settings panel. Changes appl
 - `popup.html / popup.css / popup.js` - the settings panel
 - `icons/` - extension icons
 
+## Changelog
+
+- **1.0.1** - Fixed the glow being hidden by the black side bars in theater mode.
+- **1.0.0** - Initial release.
+
 ## Credits
 
 Made by Deepak Katiyar. Not affiliated with or endorsed by YouTube or Google.

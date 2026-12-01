@@ -1,3 +1,4 @@
+/* Ambient Light for YouTube - created by Deepak Katiyar */
 #ytal-wrap {
   position: fixed;
   left: 0;
@@ -29,4 +30,21 @@ html.ytal-on #player-container-inner {
 html.ytal-on #cinematics,
 html.ytal-on #cinematics-container {
   display: none !important;
+}
+
+/* Theater / wide mode: the player and its containers paint solid black bars
+   across the page width, which hides the glow. Make them see-through. */
+html.ytal-on .html5-video-player,
+html.ytal-on #movie_player,
+html.ytal-on #player,
+html.ytal-on #player-container,
+html.ytal-on #full-bleed-container,
+html.ytal-on #player-full-bleed-container,
+html.ytal-on #player-wide-container,
+html.ytal-on ytd-watch-flexy[theater] #player-theater-container,
+html.ytal-on ytd-watch-flexy[full-bleed-player] #player-full-bleed-container,
+html.ytal-on ytd-watch-flexy[theater] #columns,
+html.ytal-on .html5-video-container {
+  background: transparent !important;
+  background-color: transparent !important;
 }
